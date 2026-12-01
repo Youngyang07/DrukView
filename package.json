@@ -16,14 +16,14 @@
     "job": "tsx scripts/run-job.ts"
   },
   "dependencies": {
-    "fast-xml-parser": "^5.2.0",
+    "fast-xml-parser": "^5.12.1",
     "next": "^16.4.6",
     "pg": "^8.13.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.4",
+    "@types/node": "^26.6.11",
     "@types/pg": "^8.11.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
